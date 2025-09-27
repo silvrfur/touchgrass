@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated color tokens to match TouchGrass green theme */
+  --background: #ffffff;
+  --foreground: #475569;
+  --card: #a8d5ba;
+  --card-foreground: #4b5563;
+  --popover: #f1f5f9;
+  --popover-foreground: #475569;
+  --primary: #a8d5ba;
+  --primary-foreground: #4b5563;
+  --secondary: #ffffff;
+  --secondary-foreground: #6b7280;
+  --muted: #d1e7d5;
+  --muted-foreground: #475569;
+  --accent: #4caf50;
+  --accent-foreground: #ffffff;
+  --destructive: #ff4d4d;
+  --destructive-foreground: #ffffff;
+  --border: #f1f5f9;
+  --input: #ffffff;
+  --ring: rgba(0, 0, 0, 0.1);
+  --chart-1: #a8d5ba;
+  --chart-2: #4caf50;
+  --chart-3: #d1e7d5;
+  --chart-4: #ffffff;
+  --chart-5: #f1f5f9;
+  --radius: 0.5rem;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #475569;
+  --sidebar-primary: #a8d5ba;
+  --sidebar-primary-foreground: #4b5563;
+  --sidebar-accent: #4caf50;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #f1f5f9;
+  --sidebar-ring: rgba(0, 0, 0, 0.1);
+}
+
+/* Removed dark mode variants as per requirements */
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Added mobile-specific styles for TouchGrass app */
+@layer utilities {
+  .mobile-container {
+    @apply max-w-sm mx-auto bg-background min-h-screen;
+  }
+
+  .mobile-safe-area {
+    @apply pt-12 pb-20;
+  }
+
+  .bottom-nav-height {
+    @apply h-16;
+  }
+}
